@@ -1,13 +1,13 @@
-# Status na 2026-12-22
+# Status na 2026-12-23
 
 Prog oplacalnosci: **28.8%** | wygrana +$75 / przegrana $-30
 
 | Okres | Trejdy | Win rate | PF | Netto | z vs prog |
 |---|---|---|---|---|---|
-| Historia (do startu) | 145 | 38.6% | 1.55 | $+1,494 | 2.61 |
-| **FORWARD** (108 dni) | 14 | 28.6% | 0.99 | $-4 | -0.02 |
+| Historia (do startu) | 144 | 38.9% | 1.57 | $+1,524 | 2.67 |
+| **FORWARD** (109 dni) | 14 | 28.6% | 0.99 | $-4 | -0.02 |
 
-Max obsuniecie (cala historia): 6.9%
+Max obsuniecie (cala historia): 6.8%
 
 ## Otwarte pozycje
 - Zloto (XAU): SHORT od 2026-12-10 09:30:00-05:00, wejscie 343.28, SL 350.84, TP 324.37
