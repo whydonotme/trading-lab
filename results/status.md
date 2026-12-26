@@ -1,11 +1,11 @@
-# Status na 2026-12-25
+# Status na 2026-12-26
 
 Prog oplacalnosci: **28.8%** | wygrana +$75 / przegrana $-30
 
 | Okres | Trejdy | Win rate | PF | Netto | z vs prog |
 |---|---|---|---|---|---|
 | Historia (do startu) | 143 | 39.2% | 1.59 | $+1,554 | 2.73 |
-| **FORWARD** (111 dni) | 14 | 28.6% | 0.99 | $-4 | -0.02 |
+| **FORWARD** (112 dni) | 14 | 28.6% | 0.99 | $-4 | -0.02 |
 
 Max obsuniecie (cala historia): 6.8%
 
